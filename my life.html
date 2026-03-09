@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #333;
+        }
+
+        .container {
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* 404 Text Animation */
+        .error-code {
+            font-size: 150px;
+            font-weight: 900;
+            color: #ff6b6b;
+            margin-bottom: 0;
+            position: relative;
+            display: inline-block;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: #2d3436;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: #636e72;
+            margin-bottom: 30px;
+            max-width: 500px;
+        }
+
+        /* Button Styling */
+        .home-btn {
+            text-decoration: none;
+            background-color: #3498db;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+        }
+
+        .home-btn:hover {
+            background-color: #2980b9;
+            box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+            transform: scale(1.05);
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .error-code { font-size: 100px; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="error-code">404</div>
+        
+        <h1>Oops! Page Not Found</h1>
+        <p>Apni jeta khujchhen seta ekon o uplode kora hoy nai. Nicher button e click kore home page e fire jan.</p>
+        
+        <a href="/" class="home-btn">Back to Home</a>
+    </div>
+
+</body>
+</html>
